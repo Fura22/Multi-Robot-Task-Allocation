@@ -69,4 +69,4 @@ Python 3.13 · NumPy · Matplotlib · YAML/JSON
 ## Code
 
 The source code is not public. **It is available on request**: contact me via [LinkedIn](https://www.linkedin.com/in/francis-pannatier).
-The full report is here: [docs/report.pdf](docs/report.pdf).
+The full report is **available on request**.
